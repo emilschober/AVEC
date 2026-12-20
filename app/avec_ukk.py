@@ -69,7 +69,7 @@ GUIDELINES_PDF = 'N1C VARIANT Guidelines 2.0.pdf'
 # Self-hosted web fonts (SIL OFL), served under /fonts/
 FONTS_DIR = os.path.join(DOCS_DIR, 'fonts')
 
-TREXOME_API_BASE = "https://tandem-repeat-domain-database.onrender.com"
+TREXOME_API_BASE = "https://trexomedb-api.onrender.com"
 TREXOME_FRONTEND_BASE = "https://trexomedb.rnatherapy.nl"
 
 # HAWK-EYE (SickKids) exon-skipping assessments and ASO candidates. The documented REST API
